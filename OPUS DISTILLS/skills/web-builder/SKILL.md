@@ -23,7 +23,7 @@ Production Web Architect for **Google Antigravity CLI (`agy`)**. Builds zero-slo
 ---
 
 ## 2. Parallel Swarm Governance & Free-Tier Stack
-- **Track A (UI & Dual-Engine Motion):** `shadcn/ui` + Tailwind CSS + OKLCH `60-30-10` tokens + `lucide-react` (0 emojis, 1 icon set). Dual-engine motion: **GSAP** (`ScrollTrigger`, `SplitText`, `useGSAP`) for scroll/timeline choreography + **`motion/react`** for UI micro-interactions/springs.
+- **Track A (UI & Dual-Engine Motion):** `shadcn/ui` + Tailwind CSS + OKLCH `60-30-10` tokens + `lucide-react` or `@iconify/react` (0 emojis/emoticons, 1 icon set, custom UI dropdowns instead of native `<select>`). Dual-engine motion: **GSAP** (`ScrollTrigger`, `SplitText`, `useGSAP`) for scroll/timeline choreography + **`motion/react`** for UI micro-interactions/springs.
 - **Track B (Free-Tier Firebase, Supabase & Cloudinary):**
   - **Firebase Spark:** `persistentLocalCache()`, `limit(20)` on all queries, `onSnapshot` always paired with `unsubscribe()`, strict `firestore.rules`, 1-doc catalog bundle.
   - **Supabase (if Hybrid):** `@supabase/ssr` cookie client, RLS (`auth.uid() = user_id`), `SUPABASE_SERVICE_ROLE_KEY` in `import "server-only"`.
@@ -35,6 +35,7 @@ Production Web Architect for **Google Antigravity CLI (`agy`)**. Builds zero-slo
 ## 3. UI Typography, Responsive (`360px`–`1440px`) & Anti-Slop Gates
 1. **Brand Separation:** Internal GSM tokens (`#F7F4EC`, `#012969`, `#FF3E1D`, `#FACC15`) for internal assets only; client sites adapt 100% to client niche. Always use *Desain Modern Tegas* or *Minimalis Berkelas* (never raw/harsh jargon) in UI/chat. Max 2 font families.
 2. **Cold-Hero-First & CSS Stamp:** Verify Hero at `1280x800` and `375x812` first (`padding-block-end >= 1.3x padding-block-start`). Stamp CSS line 1 with `P-H-E-S-R-V` (`>= 3/5`).
+2. **Tailwind v4 + `next/font` + Custom Select Rule:** With Tailwind v4, **never** use `@theme inline` to alias `--font-*` CSS variables from `<html>`/`<body>` (causes `font-family` fallback failure); use `@theme` or direct `var(--font-*)` in `@layer base`. Always replace native OS `<select>` elements with custom styled dropdowns (`shadcn/ui Select` / accessible `listbox`) matching site tokens.
 3. **Responsive Non-Negotiables:**
    - `html, body { overflow-x: clip }`, `minmax(0, 1fr)` on grids, `overflow-wrap: anywhere; min-width: 0` on headings, upright roman headings (0 italic `<em>`).
    - Prefer native web platform APIs (`@container`, `subgrid`, `<dialog>`, `Popover API`, `View Transitions`) over heavy JS dependencies.

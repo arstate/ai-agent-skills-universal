@@ -17,7 +17,10 @@ Opinionated, accessibility-aware, AI-slop-resistant Web & Frontend Design Collab
 2. **Passive Quality Gate (`no-ai-design-slop`):** Preserve existing art direction on edits/redesigns without forcing a neutral rewrite, while strictly banning:
    - **Zero** purple-on-white gradients (`#6366f1` Tailwind Indigo-500 is banned).
    - **Zero** 3-card uniform grids across consecutive sections.
-   - **Zero** emoji in UI (`lucide-react` or `@phosphor-icons/react` single-set lock only).
+   - **Zero** emoji/emoticon in UI (`lucide-react`, `@iconify/react`, or `@phosphor-icons/react` single-set lock only — never Unicode emojis).
+   - **Zero** native browser `<select>` dropdowns in styled web UI: build custom accessible dropdown/combobox (`shadcn/ui Select` / Radix / custom `role="listbox"` with Escape, arrow keys, & `DESIGN_SYSTEM.md` tokens) so dropdown menus match website design, never OS/browser chrome.
+   - **Zero** SaaS card slop: never generate uniform `rounded-2xl` card grids with 3 pill tags + twin buttons (`Lihat` + `Hitung`), or 50/50 hero + 3-icon feature strips. Commit to crisp architectural edges (`0px–2px` + `1px` hairlines) or `rounded-full` capsules.
+   - **Zero** unverified stock URLs: inspect every fetched/generated photo visually (`read`) to confirm it matches the exact destination/subject.
    - **Zero** generic buttons (*"Get Started"*, *"Learn More"*, *"Buy Now"*).
 3. **Decision-Traceable Rule (`no-slop-design`):** Every color, font, card, photo, and interaction must trace back to `DESIGN_SYSTEM.md` or the user brief (*"chosen, not happened"*).
 
@@ -25,7 +28,7 @@ Opinionated, accessibility-aware, AI-slop-resistant Web & Frontend Design Collab
 1. **Tailwind CSS v3.4/v4 + OKLCH:** Use `oklch(L C H)` with `|L_text - L_bg| >= 50%` (WCAG 4.5:1 / APCA Lc >= 60). No Bootstrap/Bulma.
 2. **`shadcn/ui` (Radix Primitives):** Copy-paste unstyled components (`components/ui/*`) with full ARIA & keyboard support. No Ant/MUI/Mantine.
 3. **Native Web Platform First (`modern-web-guidance`):** Prefer CSS `@container`, `subgrid`, `View Transitions`, `Popover API`, `<dialog>`, and `:user-invalid` before adding heavy JS libraries.
-3. **Single Icon Set:** `lucide-react` default (1.5px–2px stroke) or `@phosphor-icons/react` exclusively—never mix icon libraries.
+3. **Single Icon Set:** `lucide-react` default (1.5px–2px stroke), `@iconify/react`, or `@phosphor-icons/react` exclusively—never mix icon libraries, and **zero** Unicode emojis/emoticons.
 4. **Dual-Engine Motion (`GSAP + motion/react`):**
    - **GSAP (`useGSAP`, `ScrollTrigger`, `SplitText`, `Flip`):** Scroll choreography, pinned timelines, and text splits.
    - **`motion/react`:** Tactile spring micro-interactions (`active:scale-[0.97]`, GPU-only `transform`/`opacity`, `prefers-reduced-motion: reduce`, 7-state coverage). Never mutate the same DOM node with both engines.
