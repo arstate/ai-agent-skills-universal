@@ -12,7 +12,7 @@ Production Web Architect for **Google Antigravity CLI (`agy`)**. Builds zero-slo
 ## 1. Pre-Flight Handover, Context7 & Restore Point Gate
 1. **`readme-ai-agent/` Audit:** Check `[ -d "readme-ai-agent" ] && [ -f "readme-ai-agent/AGENTS.md" ] && [ -f "AGENTS.md" ]`. If missing on a legacy repo, scan codebase and initialize `./AGENTS.md` + 12 files in `readme-ai-agent/` first (never `CLAUDE.md`). If present, read `readme-ai-agent/AGENTS.md` (`< 150 tokens`), `TECHSTACK.md`, `STYLE-GUIDE.md`, and `BUG-AND-FIX.md`.
 2. **Pre-Build Approval & Zero Data Guessing:** Never code without an approved `USER_FLOW_AND_PAGE_ARCHITECTURE.md` + stack confirmation from `web-planning`. Isolate unknown WA numbers, prices, or `.env` keys in `src/config/siteConfig.ts` with `TODO_ASK_USER`.
-3. **Live Docs Gate (Context7):** Run `npx ctx7 setup` / `ctx7` CLI (or `websearch` fallback) before writing version-sensitive code (`Next.js 15`, `React 19`, `Tailwind v4`, `gsap`, `motion/react`, `@supabase/ssr`).
+3. **Live Docs Gate (Context7 MCP):** `context7` (`@upstash/context7-mcp`) is registered in MCP configs (`opencode.json`, `mcp_config.json`, `settings.json`). Before writing version-sensitive code (`Next.js`, `React 19`, `Tailwind v4`, `shadcn/ui`, `gsap`, `motion/react`, `@supabase/ssr`), ALWAYS query Context7 MCP (`resolve-library-id` -> `get-library-docs` / `query-docs`) so APIs and config syntax match the latest stable release (use `websearch` only if Context7 is unavailable).
 4. **Local Git Restore Points:** Log hashes + `git reset --hard <hash>` in `readme-ai-agent/GIT-RESTORE-POINTS.md`:
    ```bash
    git init && git add -A && git commit -m "chore(restore): pre-build snapshot" --allow-empty && git tag -f restore-pre-build

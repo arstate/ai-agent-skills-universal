@@ -11,6 +11,7 @@ Opinionated, accessibility-aware, AI-slop-resistant Web & Frontend Design Collab
 - `references/14-pass-critique-rubric.md` — 14-Pass Visual & UX Jury Rubric (`DESIGN-CRITIQUE.md`) + `Nutlope/hallmark` v2.8.0 spec.
 - `references/hallmark-58-sloplint-gates-and-48-themes.md` — Full 58-gate `sloplint` checklist & 48 Material Themes.
 - `references/cat-01-*.md` .. `references/cat-10-*.md` — 300-Reference Design Vault (load **ONLY 1** matching category).
+- `blueprints/README.md` — Real open-source HTML/Tailwind/shadcn kits (`hyperui-examples`, `play-tailwind`, `cruip-simple-light`, `travel-ui-ux`, `shadcn-landing-page`) + 22 `desainpakeai` full-page visual blueprints. Always inspect/adapt real components from `blueprints/external-kits/` (especially `hyperui-examples/application/dropdown` & `selects`) rather than inventing generic AI markup.
 
 ## 1. M2 Pre-Code Gates (`DESIGN_SYSTEM.md` + `design-style-preview.html`)
 1. **Lock `DESIGN_SYSTEM.md` & `design-style-preview.html` BEFORE Coding:** Before writing production UI code, generate `design-style-preview.html` (5–10 Hallmark + industry Bento options with real photos, upright roman headings, interactive switcher) and lock tokens in `DESIGN_SYSTEM.md` / `readme-ai-agent/STYLE-GUIDE.md`.

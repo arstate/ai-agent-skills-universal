@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Template DesainPakeAI (22 Landing Page + 9 Fondasi)</title>
+  <style>
+    :root {
+      --bg: #141316;
+      --card-bg: #1e1d22;
+      --text: #f3f2f5;
+      --muted: #9e9ba5;
+      --accent: #7c3aed;
+      --border: #2e2c34;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 32px 24px;
+    }
+    header {
+      max-width: 1300px;
+      margin: 0 auto 32px;
+    }
+    h1 { font-size: 28px; font-weight: 700; }
+    p.sub { color: var(--muted); margin-top: 6px; font-size: 14px; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .filter-btn {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .grid {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .thumb-wrap {
+      position: relative;
+      height: 480px;
+      overflow-y: auto;
+      background: #000;
+      border-bottom: 1px solid var(--border);
+      scrollbar-width: thin;
+      scrollbar-color: var(--border) transparent;
+    }
+    .thumb-wrap img {
+      width: 100%;
+      display: block;
+    }
+    .info {
+      padding: 16px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #c4b5fd;
+      background: rgba(124, 58, 237, 0.2);
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    .title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+    }
+    .slug {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: monospace;
+      margin-top: 4px;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .actions a {
+      font-size: 12px;
+      color: #fff;
+      background: #2a2830;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+    }
+    .actions a:hover {
+      background: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Katalog Template DesainPakeAI</h1>
+    <p class="sub">22 Full Landing Page Referensi Layout (1120px) + 9 Fondasi Sistem. Setiap kartu bisa di-scroll ke bawah untuk lihat full layout sampai footer.</p>
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterCat('all')">Semua (22)</button>
+      <button class="filter-btn" onclick="filterCat('Travel')">Travel (10)</button>
+      <button class="filter-btn" onclick="filterCat('Booking & Reservasi')">Booking & Reservasi (7)</button>
+      <button class="filter-btn" onclick="filterCat('Undangan Pernikahan')">Undangan Pernikahan (4)</button>
+      <button class="filter-btn" onclick="filterCat('SaaS')">SaaS (1)</button>
+    </div>
+  </header>
+
+  <main class="grid" id="gridContainer"></main>
+
+  <script>
+    const items = [
+      { slug: "travel-valley-resort", title: "Wanara Ubud — Resor butik dengan form pesan", cat: "Travel" },
+      { slug: "travel-ocean-voyage", title: "Arunika — Kapal pesiar mewah", cat: "Travel" },
+      { slug: "travel-bespoke-cinematic", title: "Lintas Langka — Perancang perjalanan sinematik", cat: "Travel" },
+      { slug: "travel-group-tours", title: "Jelajah — Katalog tur kelompok promo akhir tahun", cat: "Travel" },
+      { slug: "travel-editorial-agency", title: "Rute Iberia — Agen perjalanan editorial Spanyol/Portugal", cat: "Travel" },
+      { slug: "travel-eco-hotel", title: "Hotel ramah lingkungan bercerita", cat: "Travel" },
+      { slug: "travel-wild-coast", title: "Resor alam liar dua destinasi", cat: "Travel" },
+      { slug: "travel-creative-village", title: "Destinasi kreatif dengan agenda", cat: "Travel" },
+      { slug: "travel-minimal-retreat", title: "Retreat minimalis multi-lokasi", cat: "Travel" },
+      { slug: "travel-tourism-board", title: "Situs resmi destinasi", cat: "Travel" },
+      { slug: "booking-restaurant-slots", title: "Meja — Reservasi restoran dengan slot jam & review", cat: "Booking & Reservasi" },
+      { slug: "booking-salon-marketplace", title: "Marketplace booking salon & spa", cat: "Booking & Reservasi" },
+      { slug: "booking-scheduling-saas", title: "SaaS penjadwalan dengan kalender", cat: "Booking & Reservasi" },
+      { slug: "booking-beauty-clinic", title: "Klinik kecantikan dengan booking online", cat: "Booking & Reservasi" },
+      { slug: "booking-fitness-class", title: "Studio fitness dengan kelas pertama", cat: "Booking & Reservasi" },
+      { slug: "booking-sport-court", title: "Sewa lapangan & komunitas olahraga", cat: "Booking & Reservasi" },
+      { slug: "booking-hospital-doctor", title: "Janji dokter rumah sakit", cat: "Booking & Reservasi" },
+      { slug: "wedding-tropical-garden", title: "Undangan taman tropis", cat: "Undangan Pernikahan" },
+      { slug: "wedding-javanese-arch", title: "Undangan adat Jawa berlengkung", cat: "Undangan Pernikahan" },
+      { slug: "wedding-minimal-peek", title: "Undangan minimalis foto mengintip", cat: "Undangan Pernikahan" },
+      { slug: "wedding-destination-site", title: "Situs destination wedding", cat: "Undangan Pernikahan" },
+      { slug: "centered-saas-landing", title: "Landing SaaS hero tengah", cat: "SaaS" }
+    ];
+
+    function render(list) {
+      const container = document.getElementById('gridContainer');
+      container.innerHTML = list.map(item => `
+        <article class="card">
+          <div class="thumb-wrap">
+            <img src="landing-references/${item.slug}.jpg" alt="${item.title}" loading="lazy">
+          </div>
+          <div class="info">
+            <span class="tag">${item.cat}</span>
+            <h2 class="title">${item.title}</h2>
+            <p class="slug">${item.slug}.jpg</p>
+            <div class="actions">
+              <a href="landing-references/${item.slug}.jpg" target="_blank">Buka Full Resolution</a>
+              <a href="landing-references/${item.slug}.webp" target="_blank">WebP Asli</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterCat(cat) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      event.target.classList.add('active');
+      if (cat === 'all') {
+        render(items);
+      } else {
+        render(items.filter(i => i.cat === cat));
+      }
+    }
+
+    render(items);
+  </script>
+</body>
+</html>

@@ -8,15 +8,24 @@ set -euo pipefail
 #   - OpenCode v2.4.1+ (~/.config/opencode/opencode.json)
 # Non-destructive: creates .bak backup, strips JSONC comments safely, preserves existing keys/secrets.
 
+export PATH="$(npm prefix -g)/bin:$PATH"
+
 if ! command -v context-mode >/dev/null 2>&1; then
   echo "[context-mode] Installing globally via npm..."
   npm install -g context-mode
 fi
 
-CONTEXT_BIN="$(command -v context-mode)"
-echo "[context-mode] Binary: $CONTEXT_BIN"
+if ! command -v context7-mcp >/dev/null 2>&1; then
+  echo "[context7] Installing @upstash/context7-mcp globally via npm..."
+  npm install -g @upstash/context7-mcp
+fi
 
-python3 - "$CONTEXT_BIN" << 'PY'
+CONTEXT_BIN="$(command -v context-mode)"
+CONTEXT7_BIN="$(command -v context7-mcp || echo "$(npm prefix -g)/bin/context7-mcp")"
+echo "[context-mode] Binary: $CONTEXT_BIN"
+echo "[context7] Binary: $CONTEXT7_BIN"
+
+python3 - "$CONTEXT_BIN" "$CONTEXT7_BIN" << 'PY'
 import json
 import re
 import shutil
@@ -24,6 +33,7 @@ import sys
 from pathlib import Path
 
 bin_path = sys.argv[1]
+ctx7_bin = sys.argv[2]
 mindmap_py = str(Path.home() / ".agents/tools/mindmap-engine/mindmap_mcp.py")
 
 
@@ -64,8 +74,9 @@ for cfg_path in [
     mcp = data.setdefault("mcpServers", {})
     mcp["context-mode"] = {"command": bin_path}
     mcp["mindmap-engine"] = {"command": "python3", "args": [mindmap_py]}
+    mcp["context7"] = {"command": ctx7_bin}
     save_with_backup(cfg_path, data)
-    print(f"[context-mode + mindmap-engine] Registered in {cfg_path}")
+    print(f"[context-mode + mindmap-engine + context7] Registered in {cfg_path}")
 
 # 2. Antigravity Desktop / Unified mcp_config.json (mcpServers schema with disabled: false)
 mcp_cfg = Path.home() / ".gemini/config/mcp_config.json"
@@ -75,8 +86,9 @@ if mcp_cfg.exists():
         mcp = data.setdefault("mcpServers", {})
         mcp["context-mode"] = {"command": bin_path, "disabled": False}
         mcp["mindmap-engine"] = {"command": "python3", "args": [mindmap_py], "disabled": False}
+        mcp["context7"] = {"command": ctx7_bin, "disabled": False}
         save_with_backup(mcp_cfg, data)
-        print(f"[context-mode + mindmap-engine] Registered in {mcp_cfg}")
+        print(f"[context-mode + mindmap-engine + context7] Registered in {mcp_cfg}")
 
 # 3. OpenCode v2.4.1+ (~/.config/opencode/opencode.json)
 opencode_cfg = Path.home() / ".config/opencode/opencode.json"
@@ -87,12 +99,17 @@ if opencode_cfg.exists():
         servers = mcp_root.setdefault("servers", {})
         servers["context-mode"] = {
             "type": "local",
-            "command": [bin_path],
+            "command": ["context-mode"],
             "disabled": False,
         }
         servers["mindmap-engine"] = {
             "type": "local",
-            "command": [sys.executable, mindmap_py],
+            "command": ["python3", mindmap_py],
+            "disabled": False,
+        }
+        servers["context7"] = {
+            "type": "local",
+            "command": [ctx7_bin],
             "disabled": False,
         }
 
