@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-16T18:49:21.339640+00:00",
-  "total_skills": 167,
-  "core_skills": 45,
+  "generated_at": "2026-12-18T19:06:05.508425+00:00",
+  "total_skills": 171,
+  "core_skills": 36,
   "categories": {
     "01-web-engineering": {
       "label": "Web Architecture, Coding, QA & Speed",
-      "count": 7
+      "count": 6
     },
     "02-ui-design-taste": {
       "label": "Web UI Systems, Design Taste & Audits",
-      "count": 11
+      "count": 6
     },
     "03-figma-visual-media": {
       "label": "Figma, Vectors, AI Photo Prompts & 4K Upscale",
-      "count": 11
+      "count": 13
     },
     "04-video-motion-audio": {
       "label": "Programmatic Video, GSAP Motion, TTS & Slide Decks",
-      "count": 11
+      "count": 10
     },
     "05-growth-copy-research": {
       "label": "Viral Content, Hooks, Strategy, Humanizer & Web Search",
-      "count": 10
+      "count": 9
     },
     "06-core-agent-browser": {
       "label": "Master Brain, YAGNI Style, Chrome CDP & System Ops",
-      "count": 12
+      "count": 9
     }
   },
   "skills": [
@@ -49,8 +49,8 @@
         "debugging"
       ],
       "rel_to_skills": "web-builder",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-builder",
-      "mtime": 1794848186.5343354
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-builder",
+      "mtime": 1797245725.4665208
     },
     {
       "name": "web-debugging",
@@ -71,8 +71,8 @@
         "debugging"
       ],
       "rel_to_skills": "web-debugging",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-debugging",
-      "mtime": 1794848186.5362754
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-debugging",
+      "mtime": 1797184203.6679382
     },
     {
       "name": "web-master-agent",
@@ -93,8 +93,8 @@
         "debugging"
       ],
       "rel_to_skills": "web-master-agent",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-master-agent",
-      "mtime": 1794848186.5413122
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-master-agent",
+      "mtime": 1797184203.8314662
     },
     {
       "name": "web-optimization",
@@ -115,8 +115,8 @@
         "debugging"
       ],
       "rel_to_skills": "web-optimization",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-optimization",
-      "mtime": 1794848186.5432792
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-optimization",
+      "mtime": 1797184203.846607
     },
     {
       "name": "web-planning",
@@ -137,8 +137,8 @@
         "debugging"
       ],
       "rel_to_skills": "web-planning",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-planning",
-      "mtime": 1794848186.5449789
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-planning",
+      "mtime": 1797184203.861725
     },
     {
       "name": "hallmark",
@@ -159,8 +159,8 @@
         "hallmark"
       ],
       "rel_to_skills": "hallmark",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/hallmark",
-      "mtime": 1794848186.5132005
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/hallmark",
+      "mtime": 1797184199.6531181
     },
     {
       "name": "iconography",
@@ -181,8 +181,8 @@
         "hallmark"
       ],
       "rel_to_skills": "iconography",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/iconography",
-      "mtime": 1794848186.5146086
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/iconography",
+      "mtime": 1797184199.73058
     },
     {
       "name": "taste-design",
@@ -203,8 +203,8 @@
         "hallmark"
       ],
       "rel_to_skills": "taste-design",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/taste-design",
-      "mtime": 1794848186.5258021
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/taste-design",
+      "mtime": 1797184203.2114172
     },
     {
       "name": "web-design",
@@ -225,8 +225,8 @@
         "hallmark"
       ],
       "rel_to_skills": "web-design",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-design",
-      "mtime": 1794848186.5380554
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-design",
+      "mtime": 1797245725.4233687
     },
     {
       "name": "figcraft-generate-design",
@@ -247,8 +247,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "figcraft-generate-design",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/figcraft-generate-design",
-      "mtime": 1794848186.5034182
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figcraft-generate-design",
+      "mtime": 1797184199.2700355
     },
     {
       "name": "figcraft-generate-library",
@@ -269,8 +269,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "figcraft-generate-library",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/figcraft-generate-library",
-      "mtime": 1794848186.5043843
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figcraft-generate-library",
+      "mtime": 1797184199.2716782
     },
     {
       "name": "figcraft-use",
@@ -291,8 +291,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "figcraft-use",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/figcraft-use",
-      "mtime": 1794848186.505451
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figcraft-use",
+      "mtime": 1797184199.273007
     },
     {
       "name": "figma-create-ui",
@@ -313,8 +313,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "figma-create-ui",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/figma-create-ui",
-      "mtime": 1794848186.5063646
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figma-create-ui",
+      "mtime": 1797184199.2743175
     },
     {
       "name": "figma-design",
@@ -335,8 +335,52 @@
         "chatgpt"
       ],
       "rel_to_skills": "figma-design",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/figma-design",
-      "mtime": 1794848186.5076237
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figma-design",
+      "mtime": 1797184199.2758622
+    },
+    {
+      "name": "figma-motion",
+      "category": "03-figma-visual-media",
+      "category_label": "Figma, Vectors, AI Photo Prompts & 4K Upscale",
+      "is_core": true,
+      "description": "Senior Motion Designer untuk Figma Motion: timeline, keyframe, animation styles, text animation native, 8-fase workflow, timing/easing presets, dan QA checklist.",
+      "tags": [
+        "4k",
+        "8k",
+        "adobe",
+        "ads",
+        "banana",
+        "blur",
+        "boost",
+        "breakdown",
+        "buram",
+        "chatgpt"
+      ],
+      "rel_to_skills": "figma-motion",
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figma-motion",
+      "mtime": 1797613216.0221117
+    },
+    {
+      "name": "figma-motion-morph",
+      "category": "03-figma-visual-media",
+      "category_label": "Figma, Vectors, AI Photo Prompts & 4K Upscale",
+      "is_core": true,
+      "description": "Autonomous Figma Motion Morph Engine (/figma-motion-morph): Mandatory Ask-First super-detailed Discovery Gate -> 5-phase gated pipeline from 1-frame-1-image prep, BiRefNet-HRSOD object segmentation + SVG vectorization (1 solid fill layer), visual crop QA, native Figma Motion draft choreography, to anti-ghosting silky morph polish & automated keyframe QA.",
+      "tags": [
+        "4k",
+        "8k",
+        "adobe",
+        "ads",
+        "banana",
+        "blur",
+        "boost",
+        "breakdown",
+        "buram",
+        "chatgpt"
+      ],
+      "rel_to_skills": "figma-motion-morph",
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/figma-motion-morph",
+      "mtime": 1797620734.5303533
     },
     {
       "name": "gen-img",
@@ -357,8 +401,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "gen-img",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/gen-img",
-      "mtime": 1794854941.8277285
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/gen-img",
+      "mtime": 1797184199.500559
     },
     {
       "name": "image-gen",
@@ -379,8 +423,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "image-gen",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/image-gen",
-      "mtime": 1794848186.515407
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/image-gen",
+      "mtime": 1797184199.7671628
     },
     {
       "name": "prompt-generator",
@@ -401,8 +445,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "prompt-generator",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/prompt-generator",
-      "mtime": 1794848186.521376
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/prompt-generator",
+      "mtime": 1797184202.8572981
     },
     {
       "name": "svg-gen",
@@ -423,8 +467,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "svg-gen",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/svg-gen",
-      "mtime": 1794848186.524879
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/svg-gen",
+      "mtime": 1797184203.12628
     },
     {
       "name": "upscale-img",
@@ -445,8 +489,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "upscale-img",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/upscale-img",
-      "mtime": 1794848186.5291843
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/upscale-img",
+      "mtime": 1797184203.3866537
     },
     {
       "name": "visual-breakdown",
@@ -467,8 +511,8 @@
         "chatgpt"
       ],
       "rel_to_skills": "visual-breakdown",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/visual-breakdown",
-      "mtime": 1794848186.5298898
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/visual-breakdown",
+      "mtime": 1797184203.5959747
     },
     {
       "name": "pdf-deck",
@@ -489,8 +533,8 @@
         "loudness"
       ],
       "rel_to_skills": "pdf-deck",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/pdf-deck",
-      "mtime": 1794848186.519518
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/pdf-deck",
+      "mtime": 1797184199.9756937
     },
     {
       "name": "remotion",
@@ -511,8 +555,8 @@
         "loudness"
       ],
       "rel_to_skills": "remotion",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/remotion",
-      "mtime": 1794848186.5222952
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/remotion",
+      "mtime": 1797184202.8869345
     },
     {
       "name": "tts-gen",
@@ -533,8 +577,8 @@
         "loudness"
       ],
       "rel_to_skills": "tts-gen",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/tts-gen",
-      "mtime": 1794848186.5278234
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/tts-gen",
+      "mtime": 1797184203.3313375
     },
     {
       "name": "web-animation",
@@ -555,8 +599,8 @@
         "loudness"
       ],
       "rel_to_skills": "web-animation",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/web-animation",
-      "mtime": 1794848186.5306857
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/web-animation",
+      "mtime": 1797184203.5966804
     },
     {
       "name": "brainstorming",
@@ -577,8 +621,8 @@
         "humanizer"
       ],
       "rel_to_skills": "brainstorming",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/brainstorming",
-      "mtime": 1794848186.4988549
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/brainstorming",
+      "mtime": 1797184199.2537804
     },
     {
       "name": "humanizer",
@@ -599,8 +643,8 @@
         "humanizer"
       ],
       "rel_to_skills": "humanizer",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/humanizer",
-      "mtime": 1794848186.5140705
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/humanizer",
+      "mtime": 1797184199.6730027
     },
     {
       "name": "social-media-research",
@@ -621,8 +665,8 @@
         "humanizer"
       ],
       "rel_to_skills": "social-media-research",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/social-media-research",
-      "mtime": 1794848186.5239334
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/social-media-research",
+      "mtime": 1797184203.1126504
     },
     {
       "name": "websearch",
@@ -643,8 +687,8 @@
         "humanizer"
       ],
       "rel_to_skills": "websearch",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/websearch",
-      "mtime": 1794848186.546376
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/websearch",
+      "mtime": 1797184204.0910013
     },
     {
       "name": "anti-yes-man",
@@ -665,8 +709,8 @@
         "genz"
       ],
       "rel_to_skills": "anti-yes-man",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/anti-yes-man",
-      "mtime": 1794848186.4970548
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/anti-yes-man",
+      "mtime": 1797184199.2424839
     },
     {
       "name": "chrome-browser-control",
@@ -687,8 +731,8 @@
         "genz"
       ],
       "rel_to_skills": "chrome-browser-control",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/chrome-browser-control",
-      "mtime": 1794848186.4999075
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/chrome-browser-control",
+      "mtime": 1797184199.2646272
     },
     {
       "name": "find-skills",
@@ -709,8 +753,8 @@
         "genz"
       ],
       "rel_to_skills": "find-skills",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/find-skills",
-      "mtime": 1794848186.5083597
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/find-skills",
+      "mtime": 1797184199.3543348
     },
     {
       "name": "free-ram",
@@ -731,8 +775,8 @@
         "genz"
       ],
       "rel_to_skills": "free-ram",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/free-ram",
-      "mtime": 1794848186.5092409
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/free-ram",
+      "mtime": 1797184199.490681
     },
     {
       "name": "gui-automation",
@@ -753,15 +797,15 @@
         "genz"
       ],
       "rel_to_skills": "gui-automation",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/gui-automation",
-      "mtime": 1794848186.511784
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/gui-automation",
+      "mtime": 1797184199.6166797
     },
     {
       "name": "opus-distills",
       "category": "06-core-agent-browser",
       "category_label": "Master Brain, YAGNI Style, Chrome CDP & System Ops",
       "is_core": true,
-      "description": "Default Master Brain (/opus-distills): direct in-brain 6-category routing across 45 core skills + Tier-2 find-skills fallback for plugins/remote.",
+      "description": "Default Master Brain (/opus-distills): direct in-brain 6-category routing across 36 consolidated core skills + 5-Milestone Workflow + Harness-Adaptive Execution (OpenCode/Antigravity/Claude/Cursor) + Indo-Caveman Ultra & Ponytail YAGNI Ultra.",
       "tags": [
         "anti-yes-man",
         "browser",
@@ -775,8 +819,8 @@
         "genz"
       ],
       "rel_to_skills": "opus-distills",
-      "abs_path": "~/Projects/ai-agent-skills-universal/OPUS DISTILLS/skills/opus-distills",
-      "mtime": 1794848896.7511973
+      "abs_path": "/mnt/HDD-2/BACKUP LINUX/FILE DATA/AI AGENT SKILLS/OPUS DISTILLS/skills/opus-distills",
+      "mtime": 1797620681.2350326
     },
     {
       "name": "tiar-browser-mcp-control",
@@ -1322,22 +1366,22 @@
       "category": "plugin:android-cli",
       "category_label": "Installed Plugin (android-cli)",
       "is_core": false,
-      "description": "Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android development and helps...",
+      "description": "Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android development and helps you create new Android projects, run Android apps on devices, manage and interact with Android virtual devices (including screenshots and UI inspection), manage Android SDK components, look up official Android documentation, and discover and install official Android skills.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/android-cli-plugin/skills",
-      "mtime": 1794848919.7681024
+      "mtime": 1795208176.961604
     },
     {
       "name": "a11y-debugging",
       "category": "plugin:chrome-devtools",
       "category_label": "Installed Plugin (chrome-devtools)",
       "is_core": false,
-      "description": "Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines.",
+      "description": "Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing semantic HTML, ARIA labels, focus states, keyboard navigation, tap targets, and color contrast.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/chrome-devtools-plugin/skills/a11y-debugging",
-      "mtime": 1794848919.759736
+      "mtime": 1795208178.0397196
     },
     {
       "name": "browsermcp",
@@ -1355,44 +1399,55 @@
       "category": "plugin:chrome-devtools",
       "category_label": "Installed Plugin (chrome-devtools)",
       "is_core": false,
-      "description": "Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation.",
+      "description": "Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pages, automating browser interactions, analyzing performance, or inspecting network requests. This skill does not apply to `--slim` mode (MCP configuration).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools",
-      "mtime": 1794848919.7612765
+      "mtime": 1795208178.0397196
+    },
+    {
+      "name": "cookie-debugging",
+      "category": "plugin:chrome-devtools",
+      "category_label": "Installed Plugin (chrome-devtools)",
+      "is_core": false,
+      "description": "Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cookie consent compliance. Use when diagnosing 401/403 errors, authentication redirects, session expiration, Cookie/Set-Cookie header issues, cookie banner consent conformance, or third-party cookie/SameSite/Partitioned cookie warnings.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/chrome-devtools-plugin/skills/cookie-debugging",
+      "mtime": 1795208178.0397196
     },
     {
       "name": "debug-optimize-lcp",
       "category": "plugin:chrome-devtools",
       "category_label": "Installed Plugin (chrome-devtools)",
       "is_core": false,
-      "description": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools.",
+      "description": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever the user asks about LCP performance, slow page loads, Core Web Vitals optimization, or wants to understand why their page's main content takes too long to appear. Also use when the user mentions \"largest contentful paint\", \"page load speed\", \"CWV\", or wants to improve how fast their hero image or main content renders.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/chrome-devtools-plugin/skills/debug-optimize-lcp",
-      "mtime": 1794848919.7621305
+      "mtime": 1795208178.0407197
     },
     {
       "name": "memory-leak-debugging",
       "category": "plugin:chrome-devtools",
       "category_label": "Installed Plugin (chrome-devtools)",
       "is_core": false,
-      "description": "Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to analyze...",
+      "description": "Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to capture, compare, or inspect heap snapshots with Chrome DevTools MCP memory tools.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/chrome-devtools-plugin/skills/memory-leak-debugging",
-      "mtime": 1794848919.7628098
+      "mtime": 1795208178.0407197
     },
     {
       "name": "troubleshooting",
       "category": "plugin:chrome-devtools",
       "category_label": "Installed Plugin (chrome-devtools)",
       "is_core": false,
-      "description": "Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues.",
+      "description": "Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pages, new_page, or navigate_page fail, or when the server initialization fails.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/chrome-devtools-plugin/skills/troubleshooting",
-      "mtime": 1794848919.7637193
+      "mtime": 1795208178.0407197
     },
     {
       "name": "cineagent-skills",
@@ -1516,6 +1571,17 @@
       "mtime": 1794848919.832707
     },
     {
+      "name": "extension-to-functions-codebase",
+      "category": "plugin:firebase",
+      "category_label": "Installed Plugin (firebase)",
+      "is_core": false,
+      "description": "Skill for converting an installed Firebase Extension (or extension source) into a standalone Cloud Functions for Firebase codebase or publishable npm package, including V1 to V2 trigger upgrades, lifecycle hooks, and declarative security",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/firebase/skills/extension_to_functions_codebase",
+      "mtime": 1795208177.9667187
+    },
+    {
       "name": "firebase-ai-logic-basics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
@@ -1524,205 +1590,315 @@
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_ai_logic_basics",
-      "mtime": 1784903482.6925218
+      "mtime": 1795208177.9679399
     },
     {
       "name": "firebase-app-hosting-basics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Deploy and manage web apps with Firebase App Hosting. Use this skill when deploying Next.js/Angular apps with backends.",
+      "description": "Deploys and manages full-stack web applications (Next.js, Angular) with Server-Side Rendering (SSR) using Firebase App Hosting. Use when deploying Next.js/Angular apps, configuring apphosting.yaml or firebase.json apphosting blocks, managing secrets, setting up GitHub CI/CD, or configuring Blaze billing requirements. Don't use for classic static web hosting, Auth, Firestore, Crashlytics, or Xcode.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_app_hosting_basics",
-      "mtime": 1784903482.6925218
+      "mtime": 1795208177.9687188
     },
     {
       "name": "firebase-auth-basics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-in, user management, or secure data...",
+      "description": "Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-in, user management, or secure data access using auth rules.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_auth_basics",
-      "mtime": 1794848919.7700713
+      "mtime": 1795208177.9687188
     },
     {
       "name": "firebase-basics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Provides foundational setup, authentication, and project management workflows for Firebase using the Firebase CLI.",
+      "description": "Provides foundational Firebase CLI setup, CLI installation, version checks (`firebase-tools@latest --version`), CLI login (including --no-localhost), project creation, project selection (`firebase use`), and app config file downloads (`google-services.json`, `GoogleService-Info.plist`). Use ONLY for CLI login, project creation/switching, or downloading app config files. Don't use for Firebase Hosting deploy, Firestore, Auth, App Hosting, Data Connect, Crashlytics, or Remote Config.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_basics",
-      "mtime": 1794848919.770746
+      "mtime": 1795208177.9687188
     },
     {
       "name": "firebase-crashlytics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Comprehensive guide for Firebase Crashlytics, including provisioning and SDK usage.",
+      "description": "Comprehensive guide for Firebase Crashlytics, including provisioning and SDK usage. Use this skill when the user needs help setting up Crashlytics, adding crash reporting, or using the Crashlytics SDK in their application.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_crashlytics",
-      "mtime": 1794848919.7716365
+      "mtime": 1795208177.9697187
     },
     {
       "name": "firebase-data-connect",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely.",
+      "description": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designing schemas with tables and relations, writing authorized queries and mutations, configuring real-time data updates, or generating type-safe SDKs. Use when you need a relational database with Firebase, or when the user mentions SQL Connect or Data Connect.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_data_connect_basics",
-      "mtime": 1794848919.7723656
+      "mtime": 1795208177.9707189
     },
     {
       "name": "firebase-firestore",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Sets up, manages, and executes queries against Cloud Firestore database instances.",
+      "description": "Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise edition), including data modeling, security rules, indexes, and SDK integrations (Web, Python, iOS, Android, Flutter). Use when creating/listing Firestore databases, defining data models/indexes, writing SDK queries, or integrating Firestore SDKs. For authoring or modifying Firestore Security Rules (firestore.rules), delegate to the firestore-rules-author subagent if subagent delegation is available, or use firestore-rules-creation otherwise. Don't use for Firebase Hosting, Data Connect, Auth, Storage/GCS, Crashlytics, Functions, or BigQuery.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_firestore",
-      "mtime": 1794848919.7733278
+      "mtime": 1795208177.9747188
     },
     {
       "name": "firebase-hosting-basics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Skill for working with Firebase Hosting (Classic). Use this when you want to deploy static web apps, Single Page Apps (SPAs), or simple microservices.",
+      "description": "Deploys and configures classic Firebase Hosting for static websites, single-page apps (SPAs), and microservices. Use when deploying static sites/SPAs, setting up custom domains, configuring firebase.json hosting settings (redirects, rewrites, headers, multi-site), or managing preview channels. Don't use for Firebase App Hosting (Next.js/SSR), Auth, Firestore queries/rules, Data Connect, or Crashlytics.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_hosting_basics",
-      "mtime": 1794848919.7738945
+      "mtime": 1795208177.975719
     },
     {
       "name": "firebase-remote-config-basics",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Comprehensive guide for Firebase Remote Config, including template management and SDK usage.",
+      "description": "Manages Firebase Remote Config templates, feature flags, loading strategies, and SDKs (Android, iOS). Use when downloading/deploying remoteconfig JSON templates, managing version history/feature flags, setting in-app defaults, fetchAndActivate(), real-time listeners, or SDK setup. Don't use for Firebase Hosting, Auth, Firestore, Data Connect, Crashlytics, or App Hosting.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_remote_config_basics",
-      "mtime": 1794848919.774691
+      "mtime": 1795208177.975719
     },
     {
       "name": "firebase-security-rules-auditor",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "A skill to evaluate how secure Firestore security rules are. Use this when Firestore security rules are updated to ensure that the generated rules are...",
+      "description": "Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly ownership checks. Use when auditing/reviewing rules, running red-team rule assessments, or scoring against auditor checklists. Don't use for Firebase CLI (login, deploy), Auth, Crashlytics, Remote Config, or database queries.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/firebase_security_rules_auditor",
-      "mtime": 1794848919.7753081
+      "mtime": 1795208177.976719
+    },
+    {
+      "name": "firestore-rules-creation",
+      "category": "plugin:firebase",
+      "category_label": "Installed Plugin (firebase)",
+      "is_core": false,
+      "description": "Designs, authors, refactors, and hardens production-grade Cloud Firestore Security Rules (firestore.rules). IMPORTANT: If subagent delegation AND the firestore-rules-author subagent are available in your environment, delegate authoring firestore.rules to the firestore-rules-author subagent. If subagent delegation is unavailable (e.g. not enabled in the IDE), firestore-rules-author is not installed, or you are running inside firestore-rules-author, follow this skill directly.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/firebase/skills/firestore_rules_creation",
+      "mtime": 1795208177.976719
     },
     {
       "name": "xcode-project-setup",
       "category": "plugin:firebase",
       "category_label": "Installed Plugin (firebase)",
       "is_core": false,
-      "description": "Safely modifies Xcode projects (.pbxproj) to add Swift Packages and link files. Use this skill whenever an iOS project needs dependencies installed (e.g.",
+      "description": "Safely modifies Xcode projects (.pbxproj) to add Swift Packages and link files. Use this skill whenever an iOS project needs dependencies installed (e.g. Firebase, Alamofire).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/firebase/skills/xcode_project_setup",
-      "mtime": 1794848919.7760346
+      "mtime": 1795208177.976719
     },
     {
       "name": "google-antigravity-sdk",
       "category": "plugin:google-antigravity-sdk",
       "category_label": "Installed Plugin (google-antigravity-sdk)",
       "is_core": false,
-      "description": "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK.",
+      "description": "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK. ACTIVATE this skill when the user wants to create, configure, or orchestrate Google Antigravity agents.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/google-antigravity-sdk/skills/google-antigravity-sdk",
-      "mtime": 1794848919.8057148
+      "mtime": 1795208177.1477082
     },
     {
       "name": "chrome-extensions",
       "category": "plugin:modern-web-guidance",
       "category_label": "Installed Plugin (modern-web-guidance)",
       "is_core": false,
-      "description": "Build and publish Chrome Extensions (Manifest V3): manifest.json, content scripts, service workers, popup/side panel, chrome.* API, Web Store.",
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/modern-web-guidance-plugin/skills/chrome-extensions",
-      "mtime": 1794848919.7661726
+      "mtime": 1795208177.0717072
     },
     {
       "name": "modern-web-guidance",
       "category": "plugin:modern-web-guidance",
       "category_label": "Installed Plugin (modern-web-guidance)",
       "is_core": false,
-      "description": "Search modern HTML/CSS/JS best practices (popover, view transitions, container queries, CWV, modern UI/forms). Skip backend SQL/Docker/CLI.",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: - UI/Layout: Modals, dialogs, popovers, Glassmorphism/backdrop-filters, anchor positioning, container queries, `:has()`, `:user-valid`. - Scroll/Motion: View Transitions, Scroll-driven animations, scroll parallax/reveals. - Performance: CWV (LCP, INP), content-visibility, Fetch Priority, image optimization. - System/APIs: Local filesystem access, WebUSB, WebSockets sync, WebAssembly widgets. - Frameworks: Adapting layout/styles in React, Vue, Angular. - General Frontend: Forms, autofill, advanced inputs, custom scrollbars, modern component states, etc. DO NOT trigger for: - Backend: Database SQL, ORMs, Express API routes. - Pipelines: CI/CD deployment, Docker, Actions. - Generic: Local scripts (Python/Go tools), ESLint, Git.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance",
-      "mtime": 1794848919.7672737
+      "mtime": 1795208177.0751653
     },
     {
       "name": "alphafold-database-fetch-and-analyze",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Retrieve and analyze AlphaFold predicted structures for a protein. Use when the user provides a specific UniProt Accession ID and wants structural...",
+      "description": "Retrieve and analyze AlphaFold predicted structures for a protein. Use when the user provides a specific UniProt Accession ID and wants structural confidence metrics (pLDDT), domain boundary analysis, or disorder assessment. Do not use if the user only has a protein name, gene name, or amino acid sequence — ask for a UniProt ID first.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/alphafold_database_fetch_and_analyze",
-      "mtime": 1794848919.7939255
+      "mtime": 1795208177.8577173
+    },
+    {
+      "name": "alphagenome-atlas-website-links",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Constructs deep-links and URLs for the AlphaGenome Atlas website. Supports generating single-variant exploration links (1-based VCF-style coordinates), genomic locus views (1-based closed chr:start-end), candidate summary tables, and AlphaGenome reference vs. alternate predictions. Use when visualizing, exploring, charting, or linking genetic variants and genomic loci on the AlphaGenome Atlas, or when asked to inspect, view, or link predictions for a genomic variant. Don't use for computing raw AlphaGenome variant predictions directly without Atlas URLs (use alphagenome-single-variant-analysis or alphagenome-variant-impact-score).",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/alphagenome_atlas_website_links",
+      "mtime": 1795208177.7946432
     },
     {
       "name": "alphagenome-single-variant-analysis",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Analyzes genetic variant effects on gene expression (RNA-seq), chromatin accessibility (DNASE), histone marks (ChIP), and transcription factors using...",
+      "description": "Analyzes genetic variant effects on gene expression (RNA-seq), chromatin accessibility (DNASE), histone marks (ChIP), and transcription factors using the AlphaGenome API. Use when the user asks about non-coding variant effects, pathogenicity, clinical significance, disease associations, functional effects, gene expression changes, splicing disruption, or regulatory effects in promoters and enhancers. Also use for resolving biological terms to tissue/cell-type ontologies (UBERON/CL) or analyzing variants in chr:pos:ref>alt format.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/alphagenome_single_variant_analysis",
-      "mtime": 1794848919.7968128
+      "mtime": 1795208177.7987165
+    },
+    {
+      "name": "alphagenome-variant-impact-score",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Score, annotate, and analyze the functional impact of genetic variants using AlphaGenome Variant Impact (AVI) scores. Query variants in chr:pos:ref>alt format, annotate VCF/tabular callsets, perform saturation mutagenesis window scans (1-based closed chr:start-end), and extract GENCODE v46 GTF gene/exon/junction coordinates all via the AlphaGenome Atlas API.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/alphagenome_variant_impact_score",
+      "mtime": 1795208177.8506575
+    },
+    {
+      "name": "biomolecular-structure-viewer",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Interactive 3D biomolecular structure viewer via Mol*. Renders 3D molecular structures from local workspace files (.cif, .mmcif, .pdb) or conversation artifacts, and manages user 3D annotations and highlighted residues. Use when the user asks to visualise a protein or nucleic acid, display a 3D structure, or asks about 3D biomolecular structure annotations and highlighted residues.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/biomolecular_structure_viewer",
+      "mtime": 1795208177.7930882
     },
     {
       "name": "chembl-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures.",
+      "description": "Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures. Use when the user asks about compounds, targets, IC50/Ki values, drug mechanisms, or structure searches.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/chembl_database",
-      "mtime": 1794848919.789973
+      "mtime": 1795208177.7727163
+    },
+    {
+      "name": "cheminformatics-cofolding",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Co-folds protein-ligand, protein-DNA/RNA, and covalent inhibitor complexes: prepares AlphaFold 3 JSON, Boltz-2 YAML, and Boltz API (boltz-2.1) inputs, extracts bound ligand poses from mmCIF/PDB, and computes 3D protein-ligand interaction fingerprints (PLIF) and pharmacophore overlaps.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/cheminformatics_cofolding",
+      "mtime": 1795208177.8786528
+    },
+    {
+      "name": "cheminformatics-core",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Computes RDKit physicochemical descriptors (MW, cLogP, TPSA, CNS MPO, SA score), PAINS/Brenk structural alerts, pH 7.4 ionization, congeneric series curation, activity cliffs, combinatorial library enumeration, vendor pricing, and organometallic %V_bur sterics.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/cheminformatics_core",
+      "mtime": 1795208177.757852
+    },
+    {
+      "name": "cheminformatics-doc2mol",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Extracts and curates validated chemical structures from patents, literature, synthesis procedures, and Markush core/R-group tables: resolves IUPAC names via OPSIN and PubChem, retrieves Google Patents full text and assay tables, and exports curated SDF/CSV.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/cheminformatics_doc2mol",
+      "mtime": 1795208177.768029
+    },
+    {
+      "name": "cheminformatics-ml",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Trains, benchmarks, and evaluates predictive SAR and QSAR/ADMET models for chemical series: small-N regularized regressors, nested cross-validation, Tukey HSD model tiering, scaffold/temporal splitting, matched molecular pairs (MMPA), similarity attribution maps, model persistence, and candidate scoring.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/cheminformatics_ml",
+      "mtime": 1795208177.7798567
+    },
+    {
+      "name": "cheminformatics-physics",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Simulates 3D molecular physics, conformer ensembles, and CADD workflows: pH-dependent ligand and receptor protonation, ETKDGv3 3D conformer generation, dihedral/relaxed PES torsion scans, AutoDock Vina/smina docking, conformational ligand strain energy, PROTAC/macrocycle 3D geometry, and OpenMM molecular dynamics.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/cheminformatics_physics",
+      "mtime": 1795208177.790772
+    },
+    {
+      "name": "cheminformatics-reactions",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Proposes and models organic reactions, retrosynthesis, multi-step synthesis routes, intramolecular cyclizations, and reaction SMARTS: checks experimental precedents first, validates atom conservation, prochirality (pro-R/pro-S, Re/Si), topicity, 1H/13C NMR equivalence, and stereogenesis, and renders 2D curved-arrow mechanisms.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/cheminformatics_reactions",
+      "mtime": 1795208177.8707175
     },
     {
       "name": "clinical-trials-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query ClinicalTrials.gov via APIv2. Use when you want to search for trials by condition, drug, location, status, or phase; retrieve trial details by...",
+      "description": "Query ClinicalTrials.gov via APIv2. Use when you want to search for trials by condition, drug, location, status, or phase; retrieve trial details by NCT ID; check eligibility/inclusion criteria; count trials across conditions or time periods; identify a sponsor's trial portfolio; find recruiting trials for patient matching.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/clinical_trials_database",
-      "mtime": 1794848919.7924762
+      "mtime": 1795208177.7857165
     },
     {
       "name": "clinvar-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Use when needing clinical significance, pathogenicity classifications (e.g., Pathogenic, Benign, VUS), clinical evidence rationales, or finding \"hard...",
+      "description": "Use when needing clinical significance, pathogenicity classifications (e.g., Pathogenic, Benign, VUS), clinical evidence rationales, or finding \"hard positive\" benchmark controls for human genomic variants.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/clinvar_database",
-      "mtime": 1794848919.7849646
+      "mtime": 1795208177.7930882
     },
     {
       "name": "credentials",
@@ -1733,84 +1909,84 @@
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/credentials",
-      "mtime": 1784903482.5834918
+      "mtime": 1795208177.8447173
     },
     {
       "name": "dbsnp-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Use when you want to look up, map, and search for short genetic variants (SNPs, indels) in NCBI's dbSNP database.",
+      "description": "Use when you want to look up, map, and search for short genetic variants (SNPs, indels) in NCBI's dbSNP database. Resolves between rsIDs, genomic coordinates in VCF format, and HGVS strings. For an rsID, returns variant type, gene associations, clinical significance, allele frequencies, and genomic coordinates (GRCh38).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/dbsnp_database",
-      "mtime": 1794848919.7985408
+      "mtime": 1795208177.755716
     },
     {
       "name": "embl-ebi-ols",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query and search the EMBL-EBI Ontology Lookup Service (OLS) for biomedical ontology terms, definitions, and hierarchies across 250+ ontologies (e.g....",
+      "description": "Query and search the EMBL-EBI Ontology Lookup Service (OLS) for biomedical ontology terms, definitions, and hierarchies across 250+ ontologies (e.g., GO, DOID, HP). Use when the user asks to search for terms, retrieve details, navigate hierarchies (parents, children, ancestors), look up properties and individuals, get autocomplete suggestions, or access ontology metadata and statistics.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/embl_ebi_ols",
-      "mtime": 1794848919.7801383
+      "mtime": 1795208177.7947097
     },
     {
       "name": "encode-ccres-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the ENCODE Registry of cis-Regulatory Elements (cCREs) via the SCREEN GraphQL API, or make custom queries to the ENCODE Portal REST API for...",
+      "description": "Query the ENCODE Registry of cis-Regulatory Elements (cCREs) via the SCREEN GraphQL API, or make custom queries to the ENCODE Portal REST API for experiments and files (ChIP-seq peaks, etc.). Use when you want to query regulatory annotations or raw experimental data across human cell types.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/encode_ccres_database",
-      "mtime": 1794848919.7907686
+      "mtime": 1795208177.765716
     },
     {
       "name": "ensembl-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the Ensembl database to resolve gene, transcript, and protein IDs, fetch genomic or protein sequences, retrieve gene structures (exons), and get...",
+      "description": "Query the Ensembl database to resolve gene, transcript, and protein IDs, fetch genomic or protein sequences, retrieve gene structures (exons), and get variant consequence and effect predictions (VEP). Use this skill as a primary ID translator, genomic sequence database and variant effect prediction tool.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/ensembl_database",
-      "mtime": 1794848919.800037
+      "mtime": 1795208177.7967167
     },
     {
       "name": "foldseek-structural-search",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API.",
+      "description": "Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API. Use ONLY when the user provides a physical 3D coordinate file (.cif, .mmcif, or .pdb) and wants to find structurally similar proteins. Do NOT use if the user only provides a protein sequence, gene name, or UniProt ID.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/foldseek_structural_search",
-      "mtime": 1794848919.8032923
+      "mtime": 1795208177.7987165
     },
     {
       "name": "gnomad-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the Genome Aggregation Database (gnomAD). Use when determining the rarity or allele frequency of specific genetic variants, retrieving gene...",
+      "description": "Query the Genome Aggregation Database (gnomAD). Use when determining the rarity or allele frequency of specific genetic variants, retrieving gene constraint metrics (pLI, LOEUF) to assess loss-of-function intolerance, finding variants in a genomic region or gene, or querying structural variants. Don't use for analyzing individual patient genomes, tracking somatic mutations in cancer (use COSMIC), or requesting raw sequencing reads (use ENA).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/gnomad_database",
-      "mtime": 1794848919.783761
+      "mtime": 1795208177.8447173
     },
     {
       "name": "gtex-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Use when you want to retrieve quantitative RNA expression data and variant eQTL information from the GTEx (Genotype-Tissue Expression) Project across...",
+      "description": "Use when you want to retrieve quantitative RNA expression data and variant eQTL information from the GTEx (Genotype-Tissue Expression) Project across 54 non-diseased tissue sites.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/gtex_database",
-      "mtime": 1794848919.7769206
+      "mtime": 1795208177.749716
     },
     {
       "name": "human-protein-atlas-database",
@@ -1821,205 +1997,216 @@
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/human_protein_atlas_database",
-      "mtime": 1784903482.592521
+      "mtime": 1795208177.7648296
     },
     {
       "name": "interpro-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain...",
+      "description": "Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain; annotate genomes with protein families and GO terms. InterPro combines 14 databases (e.g., Pfam, CDD) into one searchable resource. InterPro-N significantly expands annotation and sequence coverage with deep learning. Includes domain architecture (IDA) search.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/interpro_database",
-      "mtime": 1794848919.7778137
+      "mtime": 1795208177.8477173
     },
     {
       "name": "jaspar-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the JASPAR database for Transcription Factor (TF) binding profiles. Use when retrieving Position Frequency Matrices (PFMs) or Position Weight...",
+      "description": "Query the JASPAR database for Transcription Factor (TF) binding profiles. Use when retrieving Position Frequency Matrices (PFMs) or Position Weight Matrices (PWMs) for specific TFs, resolving gene symbols to JASPAR Matrix IDs, or getting TF metadata. Supports multiple output formats (MEME, TRANSFAC, PFM, JASPAR, YAML).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/jaspar_database",
-      "mtime": 1794848919.7946568
+      "mtime": 1795208177.7747164
     },
     {
       "name": "literature-search-arxiv",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Search for scientific papers, preprints, and publications on arXiv. Extract metadata, abstracts, and download full-text PDFs or HTML versions of papers.",
+      "description": "Search for scientific papers, preprints, and publications on arXiv. Extract metadata, abstracts, and download full-text PDFs or HTML versions of papers. Use when the user asks to find research papers, literature, or specific arXiv IDs.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/literature_search_arxiv",
-      "mtime": 1794848919.7843525
+      "mtime": 1795208177.7930882
     },
     {
       "name": "literature-search-biorxiv",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Browse, filter, and download life sciences, biology, and medical preprints from bioRxiv and medRxiv.",
+      "description": "Browse, filter, and download life sciences, biology, and medical preprints from bioRxiv and medRxiv. Supports fetching paper metadata by DOI, and browsing by date range with category and keyword filters. Keyword filtering is local, so date ranges MUST be narrow (1-4 weeks) with a category to prevent timeouts.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/literature_search_biorxiv",
-      "mtime": 1794848919.7952998
+      "mtime": 1795208177.7977166
     },
     {
       "name": "literature-search-europepmc",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Search Europe PMC for scientific literature and download open-access full texts and PDFs.",
+      "description": "Search Europe PMC for scientific literature and download open-access full texts and PDFs. Retrieve full-text XML/plain text by PMCID, get citation lists and bibliography.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/literature_search_europepmc",
-      "mtime": 1794848919.7822714
+      "mtime": 1795208177.7877164
     },
     {
       "name": "literature-search-openalex",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and keywords.",
+      "description": "Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and keywords. Use when searching academic papers, resolving DOIs, downloading open-access PDFs, finding an author's publications, aggregating bibliometric data (citation counts, h-index, impact factor), exploring the research taxonomies, or performing DOI lookups.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/literature_search_openalex",
-      "mtime": 1794848919.7893126
+      "mtime": 1795208177.8807917
     },
     {
       "name": "ncbi-sequence-fetch",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Retrieve protein and nucleotide sequences from NCBI databases using E-utilities.",
+      "description": "Retrieve protein and nucleotide sequences from NCBI databases using E-utilities. Supports direct accession lookup, CDS translation, gene+organism search, locus lookup, PubMed-linked sequences, patent protein extraction, and organism+length fallback search. Use when you need to fetch biological sequences by accession, gene name, locus tag, PubMed ID, or patent number.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/ncbi_sequence_fetch",
-      "mtime": 1794848919.782986
+      "mtime": 1795208177.8557174
     },
     {
       "name": "openfda-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query, search, and download data from the openFDA API for drugs, devices, foods, tobacco, cosmetics, animal and veterinary products, substances, and...",
+      "description": "Query, search, and download data from the openFDA API for drugs, devices, foods, tobacco, cosmetics, animal and veterinary products, substances, and transparency data. Use for FDA adverse events, recalls, labeling, approvals, shortages, 510(k) clearances, NDC lookups, and any FDA safety or regulatory data query across all 28 API endpoints.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/openfda_database",
-      "mtime": 1794848919.8016143
+      "mtime": 1795208177.850725
     },
     {
       "name": "opentargets-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for...",
+      "description": "Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/opentargets_database",
-      "mtime": 1794848919.8025172
+      "mtime": 1795208177.8517172
     },
     {
       "name": "pdb-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Use when you want to search for or download experimentally-determined 3D structures for biomolecules (proteins, nucleic acids, bound ligands).",
+      "description": "Use when you want to search for or download experimentally-determined 3D structures for biomolecules (proteins, nucleic acids, bound ligands). Supports searching by sequence similarity, structure similarity, chemical and other attributes. Also use to get metadata about biomolecular structure experiments.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/pdb_database",
-      "mtime": 1794848919.7808843
+      "mtime": 1795208177.7717164
     },
     {
       "name": "predictingthepast",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Ancient text restoration, attribution, dating, contextualization, and embedding via Aeneas (Latin) / Ithaca (Ancient Greek).",
+      "description": "Ancient text restoration, attribution, dating, contextualization, and embedding via Aeneas (Latin) / Ithaca (Ancient Greek). Use when asked to \"restore\", \"attribute\", \"date\", \"contextualize\", \"find parallels\", \"where was it written\", \"when was it written\", \"embed\", or \"analyze\" an ancient text, inscription, or epigraphic document, or when the user mentions \"Aeneas\", or \"Ithaca\".",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/predictingthepast",
-      "mtime": 1794848919.8048983
+      "mtime": 1795208177.8587174
     },
     {
       "name": "protein-sequence-msa",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Performs multiple sequence alignment of proteins with EBI Clustal Omega. Use when you need to align multiple sequences to assess similarity, domain...",
+      "description": "Performs multiple sequence alignment of proteins with EBI Clustal Omega. Use when you need to align multiple sequences to assess similarity, domain conservation, or key residue conservation. Supports up to 4000 sequences and a maximum file size of 4 MB. Do not use to search for homologous proteins in a database (use MMseqs2, BLAST), align non-protein sequences (DNA, RNA), perform structural alignment (use Foldseek, PyMOL), or if you only have a single sequence.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/protein_sequence_msa",
-      "mtime": 1794848919.7879848
+      "mtime": 1795208177.843717
     },
     {
       "name": "protein-sequence-similarity-search",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Searches for homologous protein sequences using MMseqs2 (fast, default) or BLAST (comprehensive, fallback).",
+      "description": "Searches for homologous protein sequences using MMseqs2 (fast, default) or BLAST (comprehensive, fallback). Trigger this whenever the user provides a protein sequence or FASTA file and asks to find homologues, sequence matches, or wants to infer protein function based on sequence similarity, but not when the user wants to infer protein function based on structural similarity.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/protein_sequence_similarity_search",
-      "mtime": 1794848919.792257
+      "mtime": 1795208177.8677175
     },
     {
       "name": "pubchem-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics.",
+      "description": "Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics. Use when a user asks about a specific chemical, drug, or molecule.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/pubchem_database",
-      "mtime": 1794848919.8008268
+      "mtime": 1795208177.7737162
     },
     {
       "name": "pubmed-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text.",
+      "description": "Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text. Link published research to biological databases (gene, protein, nucleotide, PubChem) to discover associations between papers and specific compounds or genes. Verify medical spelling, match raw citations, and cache result sets for bulk processing. Interfaces NCBI E-utilities and PMC BioC APIs.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/pubmed_database",
-      "mtime": 1794848919.7993264
+      "mtime": 1795208177.7757163
     },
     {
       "name": "pymol",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Visualize, analyze, and render protein and molecular structures using PyMOL.",
+      "description": "Visualize, analyze, and render protein and molecular structures using PyMOL. Use when the user wants to create images of protein structures, perform structural alignments or superposition, measure distances or contacts, highlight binding sites or active site residues, color by B-factor/pLDDT, or analyze protein-ligand interactions. Do not use for docking, molecular dynamics, or sequence-only analysis.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/pymol",
-      "mtime": 1794848919.7886293
+      "mtime": 1795208177.7547162
     },
     {
       "name": "quickgo-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the QuickGO and Evidence & Conclusion Ontology (ECO) REST API. Use this when you need to map genes to biological processes, molecular functions...",
+      "description": "Query the QuickGO and Evidence & Conclusion Ontology (ECO) REST API. Use this when you need to map genes to biological processes, molecular functions, or cellular components, find genes associated with a specific pathway/GO term, or explore the Gene Ontology hierarchy. Do not use for querying drug targets (use OpenTargets) or mechanistic signaling pathway diagrams (use KEGG).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/quickgo_database",
-      "mtime": 1794848919.7977846
+      "mtime": 1795208177.7847164
+    },
+    {
+      "name": "rdkit-general",
+      "category": "plugin:science",
+      "category_label": "Installed Plugin (science)",
+      "is_core": false,
+      "description": "Generates 2D chemical structure depictions (PNG/SVG), interactive HTML compound grids, standalone chemical applications/visualizers, and ChemDraw (.cdxml/.cdx) documents using ACS 1996 publication styling; validates IUPAC/stereochemical nomenclature and provides shared RDKit version compatibility helpers.",
+      "tags": [],
+      "rel_to_skills": "",
+      "abs_path": "~/.gemini/config/plugins/science/skills/rdkit_general",
+      "mtime": 1795208177.7521484
     },
     {
       "name": "reactome-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the Reactome database (Analysis and Content Services). Use when the user asks about pathway analysis, gene list enrichment, retrieving results by...",
+      "description": "Query the Reactome database (Analysis and Content Services). Use when the user asks about pathway analysis, gene list enrichment, retrieving results by token, finding unmapped or not-found identifiers, mapping identifiers, reaction participants (inputs, outputs), pathway hierarchy (including top-level pathways), diagram export, cross-reference mapping, or searching the knowledgebase.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/reactome_database",
-      "mtime": 1794848919.7954762
+      "mtime": 1795208177.7887166
     },
     {
       "name": "science-skills-common",
@@ -2048,66 +2235,66 @@
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Query the STRING database for protein-protein interactions (PPIs), functional enrichment, and homology.",
+      "description": "Query the STRING database for protein-protein interactions (PPIs), functional enrichment, and homology. Use when the user asks about interactions between specific proteins, interaction evidence, confidence scores, protein interaction partners, or pathway enrichments.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/string_database",
-      "mtime": 1794848919.7873442
+      "mtime": 1795208177.7877164
     },
     {
       "name": "ucsc-conservation-and-tfbs",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Fetch Evolutionary Conservation scores (phyloP, phastCons) and Transcription Factor Binding Sites (TFBS) from the UCSC Genome Browser.",
+      "description": "Fetch Evolutionary Conservation scores (phyloP, phastCons) and Transcription Factor Binding Sites (TFBS) from the UCSC Genome Browser. Use when analyzing whether genomic variants or regions are evolutionarily conserved, functionally important, or bounded by TF regulators across major projects (ENCODE, JASPAR, ReMap).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/ucsc_conservation_and_tfbs",
-      "mtime": 1794848919.7816138
+      "mtime": 1795208177.7841778
     },
     {
       "name": "unibind-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Queries the UniBind database for experimentally validated transcription factor (TF) binding sites.",
+      "description": "Queries the UniBind database for experimentally validated transcription factor (TF) binding sites. Use when retrieving direct TF-DNA interaction datasets, downloading binding site coordinates (BED/FASTA) for local analysis, or listing available datasets by species, cell line, or TF name. Don't use to query specific intervals, locations, genes, motif models or expression data.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/unibind_database",
-      "mtime": 1794848919.791542
+      "mtime": 1795208177.8567173
     },
     {
       "name": "uniprot-database",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Access protein metadata, function, taxonomy, and sequences across UniProtKB, UniParc, and UniRef.",
+      "description": "Access protein metadata, function, taxonomy, and sequences across UniProtKB, UniParc, and UniRef. Use when searching for proteins, mapping identifiers, or retrieving functional annotations and publications. Don't use for sequence alignment, protein folding, or sequence similarity search (use specialized skills for those tasks).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/uniprot_database",
-      "mtime": 1794848919.7866461
+      "mtime": 1795208177.8527174
     },
     {
       "name": "uv",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH.",
+      "description": "Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/uv",
-      "mtime": 1794848919.7794476
+      "mtime": 1795208177.7717164
     },
     {
       "name": "workflow-skill-creator",
       "category": "plugin:science",
       "category_label": "Installed Plugin (science)",
       "is_core": false,
-      "description": "Distills a completed user workflow or interaction into a reusable agent skill.",
+      "description": "Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or when they say \"make this a skill\", \"create a skill from what we just did\", \"package this workflow\" or similar. Do not use for creating skills from scratch without an existing workflow (use a generic skill-creator for that).",
       "tags": [],
       "rel_to_skills": "",
       "abs_path": "~/.gemini/config/plugins/science/skills/workflow_skill_creator",
-      "mtime": 1794848919.7786226
+      "mtime": 1795208177.7757163
     },
     {
       "name": "tiar-versioning-doc-guard",

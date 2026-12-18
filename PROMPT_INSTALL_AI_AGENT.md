@@ -39,12 +39,12 @@ Ensure skills are installed into the following agent directories:
 
 And verify global auto-boot rules & MCP configs:
 - **OpenCode (v2.4.1+):**
-  - `~/.config/opencode/AGENTS.md` (V2 tool-mapping bridge)
-  - `~/.config/opencode/opencode.json` (`mcp.servers` for `context-mode` & `mindmap-engine`, plus `instructions`)
+  - `~/.config/opencode/AGENTS.md` (V2 tool-mapping & harness bridge)
+  - `~/.config/opencode/opencode.json` (`mcp.servers` for `context7` & `mindmap-engine`, plus `instructions`)
   - Run `opencode debug config` to verify config & MCP registration without errors
 - **Antigravity (`agy` CLI & Desktop v2.0.6+):**
   - `~/.gemini/AGENTS.md` & `~/.gemini/GEMINI.md`
-  - `~/.gemini/config/mcp_config.json` & `~/.gemini/settings.json` (`context-mode` & `mindmap-engine`)
+  - `~/.gemini/config/mcp_config.json` & `~/.gemini/settings.json` (`context7` & `mindmap-engine`)
   - `~/.agents/rules/opus-distills.md`
 
 ## Step 3: Verified Capabilities Overview

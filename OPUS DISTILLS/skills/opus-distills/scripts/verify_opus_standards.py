@@ -36,6 +36,8 @@ REQUIRED_24_SKILLS = [
     "figcraft-use",
     "figma-create-ui",
     "figma-design",
+    "figma-motion",
+    "figma-motion-morph",
     "find-skills",
     "free-ram",
     "gen-img",
@@ -147,6 +149,9 @@ REQUIRED_MULTI_SKILLS = {
         "auto-layout-engine-guide.md",
         "figma-bridge-and-relay-api.md",
         "design-tokens-and-gsm.md",
+    ],
+    "figma-motion-morph": [
+        "figma-motion-api-and-morph-spec.md",
     ],
     "figcraft-generate-library": [
         "code-connect-setup.md",

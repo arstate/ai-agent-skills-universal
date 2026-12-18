@@ -75,6 +75,8 @@ CATEGORIES = {
         "skills": {
             "figma-design",
             "figma-create-ui",
+            "figma-motion",
+            "figma-motion-morph",
             "figcraft-use",
             "figcraft-generate-design",
             "figcraft-generate-library",
@@ -171,6 +173,7 @@ INTENT_BOOSTS = [
     ({"slide", "slides", "presentasi", "presentation", "pitch", "deck", "pptx", "keynote", "powerpoint"}, {"pdf-deck": 75, "taste-design": 20}),
     ({"pdf"}, {"pdf-deck": 60, "taste-design": 20}),
     ({"figma", "figcraft", "use_figma"}, {"figma-design": 65, "figma-create-ui": 55, "figcraft-use": 50, "figcraft-generate-design": 48, "figcraft-generate-library": 45}),
+    ({"morph", "siluet", "silhouette", "birefnet", "figma-motion", "timeline", "keyframe"}, {"figma-motion-morph": 75, "figma-motion": 70, "figma-design": 30}),
     ({"poster", "iklan", "ads", "meta-ads", "banner", "feed", "carousel"}, {"figma-design": 60, "taste-design": 50, "social-media-research": 25}),
     ({"vektor", "vector", "svg", "eps", "adobe", "stock", "microstock"}, {"svg-gen": 75, "upscale-img": 20}),
     ({"ikon", "icon", "icons", "lucide"}, {"iconography": 70, "svg-gen": 45, "web-design": 15}),

@@ -12,11 +12,11 @@ git clone https://github.com/<USERNAME>/ai-agent-skills-universal.git
 cd ai-agent-skills-universal
 git remote add upstream https://github.com/arstate/ai-agent-skills-universal.git
 
-# 2. Pasang seluruh 34 skills, tools, & rules ke lokal
+# 2. Pasang seluruh 36 skills, tools, & rules ke lokal
 bash "OPUS DISTILLS/install-default-opus.sh"
 
-# 3. Daftarkan MCP servers (context-mode + mindmap-engine)
-bash "$HOME/.gemini/config/skills/opus-distills/scripts/setup_context_mode.sh"
+# 3. Daftarkan MCP servers (context7 + mindmap-engine)
+bash "$HOME/.gemini/config/skills/opus-distills/scripts/setup_mcp.sh"
 ```
 
 ---

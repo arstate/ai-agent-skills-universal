@@ -1,0 +1,22 @@
+name: figma-motion-morph
+slash_command: /figma-motion-morph
+version: 1.1.0
+license: MIT
+description: "Autonomous Figma Motion Morph Pipeline (/figma-motion-morph): harness-adaptive (OpenCode + Antigravity + Claude/Cursor) end-to-end 1-frame-1-image prep, BiRefNet-HRSOD segmentation + GrabCut fallback, 1-fill-layer SVG vectorization, dominant paint color sampling, anti-ghosting native Figma Motion keyframe choreography (Dot -> Silhouette -> Masked Reveal -> Expand -> Seamless Bridge Loop), and mandatory multi-gate visual/API QA."
+triggers:
+  keywords:
+    - "/figma-motion-morph"
+    - "@figma-motion-morph"
+    - "figma-motion-morph"
+    - "figma motion morph"
+    - "morph figma"
+    - "stopmotion morph"
+    - "efek morph figma"
+    - "siluet morph figma"
+output_formats:
+  - figma-native-vectors
+  - figma-native-motion-timeline
+  - svg-silhouettes
+  - qa-preview-sheets
+references_dir: "./references"
+scripts_dir: "./scripts"

@@ -15,7 +15,7 @@ A high-performance, production-ready ecosystem of **34 consolidated universal sk
 
 #### Option A — One-Shot AI Prompt (Paste into OpenCode)
 ```markdown
-Install dan inisialisasi ekosistem AI Agent Skills Universal (34 consolidated skills, OpenCode v2.4.1+ bridge, context-mode & mindmap-engine MCP) di mesin ini sekarang:
+Install dan inisialisasi ekosistem AI Agent Skills Universal (36 consolidated skills, OpenCode v2.4.1+ bridge, Context7 & mindmap-engine MCP) di mesin ini sekarang:
 
 1. Jalankan installer:
    if [ -d "$HOME/ai-agent-skills-universal" ]; then
@@ -25,12 +25,12 @@ Install dan inisialisasi ekosistem AI Agent Skills Universal (34 consolidated sk
    fi && bash "OPUS DISTILLS/install-default-opus.sh"
 
 2. Verifikasi setup OpenCode:
-   - Auto-discovery skills di `~/.agents/skills/` (34 consolidated skills)
+   - Auto-discovery skills di `~/.agents/skills/` (36 consolidated skills)
    - Bridge tool-mapping V2 di `~/.config/opencode/AGENTS.md`
-   - `opencode.json` (`mcp.servers` untuk `context-mode` & `mindmap-engine`, serta `instructions`)
+   - `opencode.json` (`mcp.servers` untuk `context7` & `mindmap-engine`, serta `instructions`)
    - Jalankan `opencode debug config` untuk memastikan MCP & instructions terbaca tanpa error.
 
-3. Restart session OpenCode agar seluruh 34 skills dan MCP servers aktif.
+3. Restart session OpenCode agar seluruh 36 skills dan MCP servers aktif.
 ```
 
 #### Option B — Manual CLI (OpenCode v2.4.1+)
@@ -52,7 +52,7 @@ opencode debug config
 
 #### Option A — One-Shot AI Prompt (Paste into Antigravity)
 ```markdown
-Install dan inisialisasi ekosistem AI Agent Skills Universal (34 consolidated skills, browser tools, context-mode & mindmap-engine MCP) di mesin ini sekarang:
+Install dan inisialisasi ekosistem AI Agent Skills Universal (36 consolidated skills, browser tools, Context7 & mindmap-engine MCP) di mesin ini sekarang:
 
 1. Jalankan installer:
    if [ -d "$HOME/ai-agent-skills-universal" ]; then
@@ -66,9 +66,9 @@ Install dan inisialisasi ekosistem AI Agent Skills Universal (34 consolidated sk
    - `~/.gemini/config/skills/`
    - `~/.gemini/antigravity-cli/skills/`
    - `~/.gemini/antigravity/skills/`
-   - `~/.gemini/AGENTS.md`, `~/.gemini/config/mcp_config.json`, dan `~/.gemini/antigravity-cli/settings.json` (`context-mode` & `mindmap-engine`)
+   - `~/.gemini/AGENTS.md`, `~/.gemini/config/mcp_config.json`, dan `~/.gemini/antigravity-cli/settings.json` (`context7` & `mindmap-engine`)
 
-3. Jalankan `/skills reload` (atau restart session) lalu konfirmasi semua 34 consolidated skills aktif.
+3. Jalankan `/skills reload` (atau restart session) lalu konfirmasi semua 36 consolidated skills aktif.
 ```
 
 #### Option B — Manual CLI (Antigravity `agy` CLI & Desktop v2.0.6+)

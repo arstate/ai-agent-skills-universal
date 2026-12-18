@@ -53,7 +53,7 @@ for src_base in "$SCRIPT_DIR/skills" "$SCRIPT_DIR"; do
       [ -d "$dest/slidedeck-gen" ] && [ ! -L "$dest/slidedeck-gen" ] && rm -rf "$dest/slidedeck-gen"
       [ -d "$dest/next-slidedeck-engine" ] && [ ! -L "$dest/next-slidedeck-engine" ] && rm -rf "$dest/next-slidedeck-engine"
       # Skip directory symlinks inside ~/.agents/skills/ to prevent duplicate skill registration in OpenCode v2.4.1+
-      if [ "$dest" = "$HOME/.agents/skills" ]; then
+      if [ "$dest" = "$HOME/.agents/skills" ] || [ "$dest" = "$HDD_SKILLS" ]; then
         rm -f "$dest/slidedeck-gen" "$dest/next-slidedeck-engine" 2>/dev/null || true
       else
         ln -sfn "pdf-deck" "$dest/slidedeck-gen"
@@ -78,12 +78,8 @@ cp -f "$SCRIPT_DIR/auto-boot-configs/.agents/rules/opus-distills.md" "$HOME/.age
 # 2b. OpenCode v2.4.1+ V2 Tool Mapping Bridge (~/.config/opencode/AGENTS.md)
 if [ -d "$HOME/.config/opencode" ] || command -v opencode >/dev/null 2>&1; then
   mkdir -p "$HOME/.config/opencode"
-  if [ ! -f "$HOME/.config/opencode/AGENTS.md" ]; then
-    cp -f "$SCRIPT_DIR/auto-boot-configs/opencode/AGENTS.md" "$HOME/.config/opencode/AGENTS.md"
-    echo "✅ OpenCode V2 Tool Mapping Bridge dipasang ke ~/.config/opencode/AGENTS.md"
-  else
-    echo "ℹ️  ~/.config/opencode/AGENTS.md sudah ada (dipertahankan, tidak ditimpa)."
-  fi
+  cp -f "$SCRIPT_DIR/auto-boot-configs/opencode/AGENTS.md" "$HOME/.config/opencode/AGENTS.md"
+  echo "✅ OpenCode V2 Tool Mapping Bridge disinkronkan ke ~/.config/opencode/AGENTS.md"
 fi
 echo "✅ Global AGENTS.md, GEMINI.md, & rules/opus-distills.md berhasil disinkronkan!"
 
@@ -154,15 +150,15 @@ if [ -f "$HOME/.agents/skills/pdf-deck/scripts/install-engine.sh" ]; then
 fi
 echo "✅ Tools & pdf-deck Engine berhasil dipasang dan dioptimasi!"
 
-# Setup context-mode and mindmap-engine MCP in Antigravity / Cursor configs
-if [ -f "$SCRIPT_DIR/skills/opus-distills/scripts/setup_context_mode.sh" ]; then
-  bash "$SCRIPT_DIR/skills/opus-distills/scripts/setup_context_mode.sh" || true
+# Setup mindmap-engine + Context7 MCP in OpenCode / Antigravity / Cursor configs (zero context-mode)
+if [ -f "$SCRIPT_DIR/skills/opus-distills/scripts/setup_mcp.sh" ]; then
+  bash "$SCRIPT_DIR/skills/opus-distills/scripts/setup_mcp.sh" || true
 fi
 
 echo ""
 echo "=========================================================================="
 echo "🎉 INSTALASI SELESAI DENGAN SUKSES!"
-echo "Semua 34 consolidated universal skills, browser tools, MCP, & rules aktif."
+echo "Semua 36 consolidated universal skills, browser tools, MCP, & rules aktif."
 echo "  • Antigravity CLI : ketik /skills reload"
 echo "  • OpenCode v2.4+  : restart session (auto-discover ~/.agents/skills/)"
 echo "=========================================================================="
